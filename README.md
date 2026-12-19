@@ -20,6 +20,8 @@
 
 - **[CatalogLift](https://github.com/Shmy1234/CatalogLift)** compares keyword and hybrid search results for misspelled product queries, even before a store has click history.
 - **[Rota](https://github.com/Shmy1234/Rota)** lets teams edit schedules offline and see which changes conflict when devices reconnect.
+- **[DropQueue](https://github.com/Shmy1234/DropQueue)** uses Rust and PostgreSQL to manage inventory holds when buyers compete for the last item.
+- **[SensorLake](https://github.com/Shmy1234/SensorLake)** aligns camera, lidar and motion data for a chosen time window while skipping unrelated chunks of a recording.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./skills-mobile-still.svg" />
