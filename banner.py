@@ -127,6 +127,6 @@ def build(mobile, motion):
 if __name__ == "__main__":
     for mobile in (False, True):
         for motion in (False, True):
-            name = "banner" + ("-mobile" if mobile else "") + ("" if motion else "-still")
+            name = "sr-processor" + ("-mobile" if mobile else "") + ("" if motion else "-still")
             data = "\n".join(build(mobile, motion)) + "\n"
             (ROOT / (name + ".svg")).write_bytes(data.encode())

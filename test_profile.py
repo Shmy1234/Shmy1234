@@ -23,10 +23,17 @@ class ProfileTests(unittest.TestCase):
                     for element in svg.iter():
                         self.assertFalse(element.tag.split("}")[-1].startswith("animate"))
 
+    def test_selected_projects(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf8")
+        projects = re.findall(r"^- .*?https://github.com/Shmy1234/([\w-]+)", readme, re.M)
+        self.assertEqual(len(projects), 6)
+        self.assertEqual(len(set(projects)), 6)
+        self.assertIn("SEC-Document-Copilot", projects)
+
     def test_banners(self):
         for mobile in (False, True):
             for motion in (False, True):
-                name = "banner" + ("-mobile" if mobile else "") + ("" if motion else "-still")
+                name = "sr-processor" + ("-mobile" if mobile else "") + ("" if motion else "-still")
                 with self.subTest(name=name):
                     image = (ROOT / (name + ".svg")).read_text(encoding="utf8")
                     self.assertEqual(image, "\n".join(build(mobile, motion)) + "\n")
