@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1002" height="76" viewBox="0 0 1002 76" role="img"><title>Tech I use</title><defs><path id="g1_84" d="M150 600H0V750H450V600H300V0H150Z"/><path id="g1_101" d="M0 525H75V600H450V525H525V225H150V150H525V75H450V0H75V75H0ZM150 375H375V450H150Z"/><path id="g1_99" d="M375 225H525V75H450V0H75V75H0V525H75V600H450V525H525V375H375V450H150V150H375Z"/><path id="g1_104" d="M150 525H225V600H450V525H525V0H375V450H150V0H0V750H150Z"/><path id="g1_73" d="M0 750H150V0H0Z"/><path id="g1_117" d="M300 0H75V75H0V600H150V150H375V600H525V0H375V75H300Z"/><path id="g1_115" d="M75 75H0V150H300V225H75V300H0V525H75V600H375V525H450V450H150V375H375V300H450V75H375V0H75Z"/></defs>
+<path fill="#101129" d="M0 0h1002v76h-1002Z"/>
+<path fill="#ffb3cb" d="M31 19h6v10h5v5h9v6h-9v5h-5v10h-6V45h-5v-5h-9v-6h9v-5h5Z"/>
+<g fill="#fff6de" transform="translate(66.00 53) scale(0.0328571 -0.0328571)"><use xlink:href="#g1_84" x="0"/><use xlink:href="#g1_101" x="525"/><use xlink:href="#g1_99" x="1125"/><use xlink:href="#g1_104" x="1725"/><use xlink:href="#g1_73" x="2625"/><use xlink:href="#g1_117" x="3150"/><use xlink:href="#g1_115" x="3750"/><use xlink:href="#g1_101" x="4275"/></g>
+<path fill="#524877" d="M254 37h723v3h-723Z"/>
+<path fill="#c9baff" d="M971 34h9v9h-9Z"/>
+</svg>

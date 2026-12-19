@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196" height="58" viewBox="0 0 196 58" role="img"><title>Portfolio</title><defs><path id="g1_80" d="M0 750H450V675H525V300H450V225H150V0H0ZM375 600H150V375H375Z"/><path id="g1_111" d="M0 525H75V600H450V525H525V75H450V0H75V75H0ZM375 450H150V150H375Z"/><path id="g1_114" d="M300 450H225V375H150V0H0V600H150V525H225V600H375V525H450V450H375V375H300Z"/><path id="g1_116" d="M0 525H75V675H150V750H225V525H375V375H225V150H375V0H150V75H75V375H0Z"/><path id="g1_102" d="M0 525H75V675H150V750H375V600H225V525H375V375H225V0H75V375H0Z"/><path id="g1_108" d="M0 750H150V0H0Z"/><path id="g1_105" d="M0 750H150V600H0ZM0 525H150V0H0Z"/></defs>
+<path fill="#ffb3cb" d="M0 5h196v48h-196Z"/>
+<path fill="#ffb3cb" d="M5 0h186v58h-186Z"/>
+<path fill="#292448" d="M5 5h186v43h-186Z"/>
+<g fill="#fff6de" transform="translate(18.00 37) scale(0.0264286 -0.0264286)"><use xlink:href="#g1_80" x="0"/><use xlink:href="#g1_111" x="600"/><use xlink:href="#g1_114" x="1200"/><use xlink:href="#g1_116" x="1725"/><use xlink:href="#g1_102" x="2175"/><use xlink:href="#g1_111" x="2625"/><use xlink:href="#g1_108" x="3225"/><use xlink:href="#g1_105" x="3450"/><use xlink:href="#g1_111" x="3675"/></g>
+<path fill="#ffb3cb" d="M152 15h21v21h-5V25h-5v5h-5v5h-5v-5h5v-5h5v-5h-11Z"/>
+</svg>

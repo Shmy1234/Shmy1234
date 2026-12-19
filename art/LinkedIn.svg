@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196" height="58" viewBox="0 0 196 58" role="img"><title>LinkedIn</title><defs><path id="g1_76" d="M150 150H375V0H0V750H150Z"/><path id="g1_105" d="M0 750H150V600H0ZM0 525H150V0H0Z"/><path id="g1_110" d="M150 525H225V600H450V525H525V0H375V450H150V0H0V600H150Z"/><path id="g1_107" d="M225 300H150V0H0V750H150V375H225V450H300V600H450V450H375V375H300V300H375V225H450V0H300V225H225Z"/><path id="g1_101" d="M0 525H75V600H450V525H525V225H150V150H525V75H450V0H75V75H0ZM150 375H375V450H150Z"/><path id="g1_100" d="M375 600V750H525V0H375V75H300V0H75V75H0V525H75V600ZM375 150V450H150V150Z"/><path id="g1_73" d="M0 750H150V0H0Z"/></defs>
+<path fill="#86e9ea" d="M0 5h196v48h-196Z"/>
+<path fill="#86e9ea" d="M5 0h186v58h-186Z"/>
+<path fill="#292448" d="M5 5h186v43h-186Z"/>
+<g fill="#fff6de" transform="translate(18.00 37) scale(0.0264286 -0.0264286)"><use xlink:href="#g1_76" x="0"/><use xlink:href="#g1_105" x="450"/><use xlink:href="#g1_110" x="675"/><use xlink:href="#g1_107" x="1275"/><use xlink:href="#g1_101" x="1800"/><use xlink:href="#g1_100" x="2400"/><use xlink:href="#g1_73" x="3000"/><use xlink:href="#g1_110" x="3225"/></g>
+<path fill="#86e9ea" d="M152 15h21v21h-5V25h-5v5h-5v5h-5v-5h5v-5h5v-5h-11Z"/>
+</svg>
