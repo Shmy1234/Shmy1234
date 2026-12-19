@@ -18,8 +18,8 @@
 
 ## Selected projects
 
+- **[SEC Document Copilot](https://github.com/Shmy1234/SEC-Document-Copilot)** answers questions about annual reports and cites the supporting passages in SEC filings.
 - **[CatalogLift](https://github.com/Shmy1234/CatalogLift)** compares search rankings for misspelled product names without relying on click history.
-- **[Rota](https://github.com/Shmy1234/Rota)** flags conflicting schedule edits when offline devices reconnect.
 - **[DropQueue](https://github.com/Shmy1234/DropQueue)** manages competing reservations for the last item using Rust and PostgreSQL.
 - **[SensorLake](https://github.com/Shmy1234/SensorLake)** aligns camera, lidar and motion data while reading only the relevant parts of a recording.
 - **[FleetSim](https://github.com/Shmy1234/FleetSim)** compares local and fleet-wide rerouting when a robot blocks a warehouse aisle.
