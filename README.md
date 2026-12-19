@@ -18,12 +18,12 @@
 
 ## Selected projects
 
-- **[CatalogLift](https://github.com/Shmy1234/CatalogLift)** compares keyword and hybrid search results for misspelled product queries, even before a store has click history.
-- **[Rota](https://github.com/Shmy1234/Rota)** lets teams edit schedules offline and see which changes conflict when devices reconnect.
-- **[DropQueue](https://github.com/Shmy1234/DropQueue)** uses Rust and PostgreSQL to manage inventory holds when buyers compete for the last item.
-- **[SensorLake](https://github.com/Shmy1234/SensorLake)** aligns camera, lidar and motion data for a chosen time window while skipping unrelated chunks of a recording.
-- **[FleetSim](https://github.com/Shmy1234/FleetSim)** compares rerouting nearby robots with replanning the whole fleet when a robot blocks an aisle.
-- **[ChipForge](https://github.com/Shmy1234/ChipForge)** simulates neural network accelerators cycle by cycle to compare how different chip designs run the same model.
+- **[CatalogLift](https://github.com/Shmy1234/CatalogLift)** compares search rankings for misspelled product names without relying on click history.
+- **[Rota](https://github.com/Shmy1234/Rota)** flags conflicting schedule edits when offline devices reconnect.
+- **[DropQueue](https://github.com/Shmy1234/DropQueue)** manages competing reservations for the last item using Rust and PostgreSQL.
+- **[SensorLake](https://github.com/Shmy1234/SensorLake)** aligns camera, lidar and motion data while reading only the relevant parts of a recording.
+- **[FleetSim](https://github.com/Shmy1234/FleetSim)** compares local and fleet-wide rerouting when a robot blocks a warehouse aisle.
+- **[ChipForge](https://github.com/Shmy1234/ChipForge)** compares chip designs by simulating the same neural network cycle by cycle.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./skills-mobile-still.svg" />
