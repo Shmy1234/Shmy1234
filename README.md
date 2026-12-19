@@ -16,6 +16,11 @@
   <img src="./signal.svg" width="100%" alt="" />
 </picture>
 
+## Selected projects
+
+- **[CatalogLift](https://github.com/Shmy1234/CatalogLift)** compares keyword and hybrid search results for misspelled product queries, even before a store has click history.
+- **[Rota](https://github.com/Shmy1234/Rota)** lets teams edit schedules offline and see which changes conflict when devices reconnect.
+
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./skills-mobile-still.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./skills-still.svg" />
