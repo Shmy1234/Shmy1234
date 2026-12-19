@@ -63,6 +63,54 @@ def identity(mobile, w, h):
     yield label(w-40, h-28, 18, "CS / 2028", mono=True, end=True)
 
 
+def traces(motion):
+    for side in (-1, 1):
+        yield f'<g transform="scale({side} 1)" fill="none" stroke-linecap="round">'
+        for i, run in enumerate([68, 96, 71, 115, 79, 106, 65, 89, 54]):
+            y = (i-4)*29
+            x = 134 - abs(i-4)*9
+            bend = (i-4)*12
+            d = f"M{x} {y}h43l{abs(bend)} {bend}h{run}"
+            yield f'<path d="{d}" stroke="#9871d8" stroke-width="1.5" opacity=".55"/>'
+            yield f'<circle cx="{x+43+abs(bend)+run}" cy="{y+bend}" r="3.2" stroke="#c399fc"/>'
+            if motion and i % 2:
+                yield f"""<path d="{d}" stroke="#f2ddff" stroke-width="2.4" stroke-dasharray="17 400">
+  <animate attributeName="stroke-dashoffset" values="18;-399" dur="5s" begin="-{(i*1.3+side)%5:.1f}s" repeatCount="indefinite"/>
+</path>"""
+        yield '</g>'
+
+
+def processor(mobile, motion):
+    origin = "translate(310 477) scale(.98)" if mobile else "translate(888 255)"
+    yield f'<g transform="{origin}">'
+    yield '<ellipse rx="304" ry="225" fill="url(#aura)" opacity=".8"/>'
+    yield from traces(motion)
+    # A clipped square projected onto each horizontal plane.
+    plate = "M-174 -6L-12 -87H12L174 -6V6L12 87H-12L-174 6Z"
+    for level, y in enumerate((78, 0, -78)):
+        yield f'<g transform="translate(0 {y})" stroke-linejoin="round">'
+        yield f'<path d="{plate}" transform="translate(0 14)" fill="#110c26" stroke="url(#edge)" stroke-width="2"/>'
+        yield '<path d="M-174 6L-12 87H12L174 6V20L12 101H-12L-174 20Z" fill="#37245c"/>'
+        for side in (-1, 1):
+            yield f'<g transform="scale({side} 1)" stroke="#c89aff" stroke-width="3">'
+            for i in range(16):
+                yield f'<path d="M{23+i*9} {85-i*4.5}v7"/>'
+            yield '</g>'
+        yield f'<path d="{plate}" fill="url(#glass)" stroke="url(#edge)" stroke-width="2.5"/>'
+        yield f'<path d="{plate}" transform="scale(.91)" fill="#160e34" fill-opacity=".62" stroke="#ae8bea"/>'
+        if level < 2:
+            yield f'<path d="{plate}" transform="scale(.79)" fill="#9551ff" filter="url(#glow)"/>'
+            yield f'<path d="{plate}" transform="scale(.77)" fill="url(#aura)" stroke="#ffeaff" stroke-width="3"/>'
+            yield '<path d="M-125 0L-9 58H9L125 0" fill="none" stroke="#e5cdff" stroke-width="2"/>'
+        else:
+            yield '<path d="M-123 0L0 -61.5L123 0L0 61.5Z" fill="url(#glass)" stroke="#d9afff"/>'
+            yield '<path d="M-123 0L0 -61.5L45 -39L-78 22.5Z" fill="#fff" opacity=".08"/>'
+            mark = "M-9 -28H-50L-58 -20V-7L-51 0H-17L-10 7V20L-18 28H-58 M10 28V-28H49L57 -20V-7L49 1H10 M32 1L59 28"
+            yield f'<path d="{mark}" transform="scale(1 .78)" fill="none" stroke="#fff4ff" stroke-width="10" stroke-linecap="square"/>'
+        yield '</g>'
+    yield '</g>'
+
+
 def build(mobile, motion):
     w, h = (620, 770) if mobile else (1200, 520)
     yield (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
