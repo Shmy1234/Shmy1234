@@ -22,6 +22,8 @@
 - **[Rota](https://github.com/Shmy1234/Rota)** lets teams edit schedules offline and see which changes conflict when devices reconnect.
 - **[DropQueue](https://github.com/Shmy1234/DropQueue)** uses Rust and PostgreSQL to manage inventory holds when buyers compete for the last item.
 - **[SensorLake](https://github.com/Shmy1234/SensorLake)** aligns camera, lidar and motion data for a chosen time window while skipping unrelated chunks of a recording.
+- **[FleetSim](https://github.com/Shmy1234/FleetSim)** compares rerouting nearby robots with replanning the whole fleet when a robot blocks an aisle.
+- **[ChipForge](https://github.com/Shmy1234/ChipForge)** simulates neural network accelerators cycle by cycle to compare how different chip designs run the same model.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./skills-mobile-still.svg" />
